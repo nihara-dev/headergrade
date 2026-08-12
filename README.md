@@ -32,6 +32,10 @@ python headergrade.py -u example.com -v
 ## Tech Stack
 `Python 3` `urllib` `ssl`
 
+##Screen Shot
+<img width="1231" height="951" alt="image" src="https://github.com/user-attachments/assets/460dd87e-9d9b-45b7-9b25-592ccbfc00c8" />
+
+
 ## Disclaimer
 For authorized security assessment and educational purposes only.
 
